@@ -1,0 +1,23 @@
+body {
+  background-color: #f4f7fb;
+}
+ 
+.page-card {
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  padding: 24px;
+}
+ 
+.table thead th {
+  background-color: #eef5ff;
+  color: #123b66;
+}
+ 
+.form-label {
+  font-weight: 600;
+}
+ 
+.btn-action {
+  min-width: 78px;
+}
